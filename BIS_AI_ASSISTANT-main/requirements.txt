@@ -1,0 +1,13 @@
+# Core runs on the standard library alone. Optional upgrades:
+sentence-transformers>=3.0   # BGE-M3 embeddings + bge-reranker-v2-m3
+anthropic>=0.40              # grounded LLM generation
+pdfplumber>=0.11             # PDF text + table extraction
+pytest>=8.0                  # tests
+# Vector DB (swap into DenseIndex): qdrant-client | pymilvus | chromadb
+beautifulsoup4>=4.12         # data_pipeline scrapers
+requests>=2.31
+streamlit>=1.40              # UI (app.py)
+pandas>=2.0
+docling>=2.0                 # step_d_parse_docling.py: layout-aware PDF + multi-page tables (falls back to pdfplumber)
+qdrant-client>=1.9           # optional dense store: BIS_QDRANT=qdrant_db (qdrant_index.py)
+playwright>=1.45             # step_b2 / step_c2 (then: playwright install chromium)
